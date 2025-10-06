@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(224, 217, 217);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.m {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgb(85, 82, 82);
+}
+
+.n {
+    color: rgb(124, 14, 36);
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.i {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.i input {
+    width: 100%;
+    padding: 15px 20px 15px 50px;
+    border: none;
+    outline: none;
+    background-color: rgb(236, 210, 233);
+    border-radius: 15px;
+    font-size: 14px;
+    color: rgb(177, 11, 11);
+}
+
+.i input::placeholder {
+    color: rgb(87, 86, 88);
+    font-family: monospace;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    outline: none;
+    background-color: brown;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px #b8b9be inset -5px -5px -10px #ffffff;
+    transition: all 0.3 ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.link {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.link a {
+    text-decoration: none;
+    color: rgb(153, 177, 204);
+    font-size: 14px;
+    transition: all 0.3 ease;
+    font-weight: 600;
+}
+
+.link a:hover {
+    color: #4d4d4d;
+    text-decoration: underline;
+}
